@@ -1,0 +1,7 @@
+export * from './kit'
+export * from './faces'
+export * from './plants'
+export * from './room'
+export * from './furniture'
+export * from './outside'
+export * from './games'

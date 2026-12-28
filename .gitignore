@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dev-dist/
+.env*
+*.local
+*.log
+coverage/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
